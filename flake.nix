@@ -194,7 +194,7 @@
     };
 
     nvimDap = {
-      url = "git+https://codeberg.org/mfussenegger/nvim-dap";
+      url = "github:mfussenegger/nvim-dap";
       flake = false;
     };
 
@@ -204,7 +204,7 @@
     };
 
     nvimDapPython = {
-      url = "git+https://codeberg.org/mfussenegger/nvim-dap-python";
+      url = "github:mfussenegger/nvim-dap-python";
       flake = false;
     };
 
