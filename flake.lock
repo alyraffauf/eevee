@@ -667,11 +667,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796764695,
-        "narHash": "sha256-Z9ejE8Szh3brmVigH9zHZ19QBTs8HHWkqN/BePe2PVc=",
+        "lastModified": 1796852428,
+        "narHash": "sha256-i81R+TFmC3Nk69m2Kq43Iu73Ukq4WMXnjP1nn76ArDk=",
         "owner": "NotAShelf",
         "repo": "nvf",
-        "rev": "e5cd00133097e93b73860c6551d836619cdae531",
+        "rev": "8ec53a00086e4edc7ac233eaf4c09ca34ead9907",
         "type": "github"
       },
       "original": {
@@ -942,11 +942,11 @@
     "resessionNvim": {
       "flake": false,
       "locked": {
-        "lastModified": 1796224273,
-        "narHash": "sha256-xIQK24GY9WSTEQ0wCkaswqjkq3P4vuG6CjMRvPPmrx4=",
+        "lastModified": 1796850557,
+        "narHash": "sha256-zEw+5aS0t1hY74jINVayA43zp5HqTzMAD5wsh72EcLs=",
         "owner": "stevearc",
         "repo": "resession.nvim",
-        "rev": "f0baa900eb1a322b6ed118e611d151ce55cb9696",
+        "rev": "da1ae75c18a7ca833f3b09548c202dfd7f5bf4ac",
         "type": "github"
       },
       "original": {
@@ -1044,11 +1044,11 @@
     "schemastore": {
       "flake": false,
       "locked": {
-        "lastModified": 1796778047,
-        "narHash": "sha256-uWyBYJbbEgULhO15TZ4p1PH+q7jLAnhW12GE2/pnHyI=",
+        "lastModified": 1796835663,
+        "narHash": "sha256-tA+nbHyWB+VikMyl/FDI7aFJ2JhSM6p34c5jB9+dMw0=",
         "owner": "b0o",
         "repo": "schemastore.nvim",
-        "rev": "39aed302504aea76c9f42d8e8673a17a0ecfc4e7",
+        "rev": "966d58c6cf5007a5ba3f668956a8a14c98aac34a",
         "type": "github"
       },
       "original": {
