@@ -15,8 +15,8 @@ nix fmt
 nix flake check
 ```
 
-Build every affected editor package after configuration changes. For Sylveon:
+Build every affected editor package after configuration changes:
 
 ```sh
-nix build .#sylveon
+nix build .#sylveon .#leafeon
 ```

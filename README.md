@@ -1,24 +1,27 @@
 # eevee
 
-My [NVF](https://github.com/NotAShelf/nvf) modules for Neovim and Sylveon, my
-packaged AstroNvim configuration.
+My [NVF](https://github.com/NotAShelf/nvf) modules for Neovim and packaged
+AstroNvim configurations (`sylveon` and `leafeon`).
 
-## Use Sylveon
+## Use Sylveon or Leafeon
 
-Run Sylveon directly:
+Run Sylveon (full language pack) or Leafeon (slim variant omitting `ansible`,
+`build`, `jvm`, `otherLanguages`, and the bundled Rust toolchain while keeping
+`rust-analyzer` and `imagemagick`) directly:
 
 ```sh
 nix run github:alyraffauf/eevee#sylveon
+nix run github:alyraffauf/eevee#leafeon
 ```
 
-To use its configuration in your own NVF build, add the flake input and import
-its module:
+To use either configuration in your own NVF build, add the flake input and
+import its module:
 
 ```nix
 {
   inputs.eevee.url = "github:alyraffauf/eevee";
 
-  imports = [inputs.eevee.neovimModules.sylveon];
+  imports = [inputs.eevee.neovimModules.sylveon]; # or neovimModules.leafeon
 }
 ```
 
@@ -57,11 +60,12 @@ nix fmt
 nix flake check
 ```
 
-After changing Sylveon or its imported modules, build and test the package:
+After changing an editor or its imported modules, build and test the packages:
 
 ```sh
-nix build .#sylveon
+nix build .#sylveon .#leafeon
 nix run .#sylveon
+nix run .#leafeon
 ```
 
 This project is available under the [MIT License](LICENSE.md).
