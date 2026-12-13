@@ -13,8 +13,22 @@ _: {
       }
       // extra;
   in {
+    options.eevee.rust.bundleToolchain = lib.mkOption {
+      type = lib.types.bool;
+      default = true;
+      description = "Bundle cargo, rustc, clippy, and rustfmt in vim.extraPackages.";
+    };
+
     config = {
-      vim.extraPackages = lib.mkAfter [pkgs.rust-analyzer pkgs.cargo pkgs.rustc pkgs.clippy pkgs.rustfmt];
+      vim.extraPackages = lib.mkAfter (
+        [pkgs.rust-analyzer]
+        ++ lib.optionals config.eevee.rust.bundleToolchain [
+          pkgs.cargo
+          pkgs.rustc
+          pkgs.clippy
+          pkgs.rustfmt
+        ]
+      );
 
       eevee.grammarPackages = lib.mkAfter [pkgs.vimPlugins.nvim-treesitter.grammarPlugins.rust];
       eevee.astroLspOpts.servers = lib.mkAfter ["rust_analyzer"];
