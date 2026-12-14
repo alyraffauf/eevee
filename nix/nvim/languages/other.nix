@@ -6,9 +6,8 @@ _: {
   }: {
     config = {
       vim.extraPackages = lib.mkAfter [
-        pkgs.elixir-ls
+        pkgs.beamMinimalPackages.elixir-ls
         pkgs.glsl_analyzer
-        pkgs.haskell-language-server
         pkgs.jinja-lsp
         pkgs.lemminx
         pkgs.ruby-lsp

@@ -5,7 +5,11 @@ _: {
     ...
   }: {
     config = {
-      vim.extraPackages = lib.mkAfter [pkgs.clojure-lsp pkgs.jdt-language-server pkgs.kotlin-language-server];
+      vim.extraPackages = lib.mkAfter [
+        pkgs.clojure-lsp
+        (pkgs.jdt-language-server.override {jdk25 = pkgs.jdk25_headless;})
+        (pkgs.kotlin-language-server.override {openjdk = pkgs.jdk21_headless;})
+      ];
       eevee.astroLspOpts.servers = lib.mkAfter ["clojure_lsp" "jdtls" "kotlin_language_server"];
     };
   };
